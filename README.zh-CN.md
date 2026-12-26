@@ -36,7 +36,7 @@ Thaumcraft 4R 将神秘时代 4 围绕研究、发现与魔法实验展开的玩
 
 ### 1.20.1-forge
 
-[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20813.jar) · [本体 API JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20813-api.jar)
+[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20813.jar)
 
 | 模组 ID | 运行 JAR | 构建版本 |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Thaumcraft 4R 将神秘时代 4 围绕研究、发现与魔法实验展开的玩
 
 ### 1.21.1-neoforge
 
-[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20813.jar) · [本体 API JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20813-api.jar)
+[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20813.jar)
 
 | 模组 ID | 运行 JAR | 构建版本 |
 | --- | --- | --- |

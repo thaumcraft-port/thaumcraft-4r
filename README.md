@@ -36,7 +36,7 @@ Matching **API and source archives** are provided as `<platform>-<build>-dev.zip
 
 ### 1.20.1-forge
 
-[Runtime ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813.zip) · [API/source ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813-dev.zip) · [Thaumcraft JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20813.jar) · [Thaumcraft API JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20813-api.jar)
+[Runtime ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813.zip) · [API/source ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.20.1-forge-20813-dev.zip) · [Thaumcraft JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20813.jar)
 
 | Mod ID | Runtime JAR | Build version |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Matching **API and source archives** are provided as `<platform>-<build>-dev.zip
 
 ### 1.21.1-neoforge
 
-[Runtime ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813.zip) · [API/source ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813-dev.zip) · [Thaumcraft JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20813.jar) · [Thaumcraft API JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20813-api.jar)
+[Runtime ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813.zip) · [API/source ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/1.21.1-neoforge-20813-dev.zip) · [Thaumcraft JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20813-20261226T103016Z-37c66d/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20813.jar)
 
 | Mod ID | Runtime JAR | Build version |
 | --- | --- | --- |
