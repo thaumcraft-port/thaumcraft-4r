@@ -32,67 +32,67 @@ Thaumcraft 4R 将神秘时代 4 围绕研究、发现与魔法实验展开的玩
 <!-- tc4r:latest-jar-versions:start -->
 ## 最新 JAR 构建版本
 
-[构建 20817](https://github.com/thaumcraft-port/thaumcraft-4r/releases/tag/build-20817-20261230T035912Z-7236cb)
+[构建 20818](https://github.com/thaumcraft-port/thaumcraft-4r/releases/tag/build-20818-20261231T142304Z-d0d223)
 
 ### 1.20.1-forge
 
-[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20817-20261230T035912Z-7236cb/1.20.1-forge-20817.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20817-20261230T035912Z-7236cb/1.20.1-forge-20817-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20817-20261230T035912Z-7236cb/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20817.jar)
+[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20818-20261231T142304Z-d0d223/1.20.1-forge-20818.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20818-20261231T142304Z-d0d223/1.20.1-forge-20818-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20818-20261231T142304Z-d0d223/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20818.jar)
 
 | 模组 ID | 运行 JAR | 构建版本 |
 | --- | --- | --- |
-| `forbidden_magic` | `forbidden-magic-forge-0.574-1.20.1-port.0.1.0-20817.jar` | `0.574-1.20.1-port.0.1.0-20817` |
-| `nodalmechanics` | `nodal-mechanics-forge-1.0.7-port.0.1.0-20817.jar` | `1.0.7-port.0.1.0-20817` |
-| `tainted_magic` | `tainted-magic-forge-8.1.1-1.20.1-port.0.1.0-20817.jar` | `8.1.1-1.20.1-port.0.1.0-20817` |
-| `thaumcraft` | `thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20817.jar` | `4.2.3.5-1.20.1-port.0.1.0-20817` |
-| `thaumicbases` | `thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20817.jar` | `1.3.1710.4-1.20.1-port.0.1.0-20817` |
-| `thaumictinkerer` | `thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20817.jar` | `2.5-1.20.1-port.0.1.0-20817` |
-| `warptheory` | `warp-theory-forge-1.5.8-GTNH-1.20.1-port.0.1.0-20817.jar` | `1.5.8-GTNH-1.20.1-port.0.1.0-20817` |
+| `forbidden_magic` | `forbidden-magic-forge-0.574-1.20.1-port.0.1.0-20818.jar` | `0.574-1.20.1-port.0.1.0-20818` |
+| `nodalmechanics` | `nodal-mechanics-forge-1.0.7-port.0.1.0-20818.jar` | `1.0.7-port.0.1.0-20818` |
+| `tainted_magic` | `tainted-magic-forge-8.1.1-1.20.1-port.0.1.0-20818.jar` | `8.1.1-1.20.1-port.0.1.0-20818` |
+| `thaumcraft` | `thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20818.jar` | `4.2.3.5-1.20.1-port.0.1.0-20818` |
+| `thaumicbases` | `thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20818.jar` | `1.3.1710.4-1.20.1-port.0.1.0-20818` |
+| `thaumictinkerer` | `thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20818.jar` | `2.5-1.20.1-port.0.1.0-20818` |
+| `warptheory` | `warp-theory-forge-1.5.8-GTNH-1.20.1-port.0.1.0-20818.jar` | `1.5.8-GTNH-1.20.1-port.0.1.0-20818` |
 
 <details>
 <summary>开发 JAR（API／源码）</summary>
 
 | 开发 JAR | 模组构建版本 |
 | --- | --- |
-| `fm/forbidden-magic-forge-0.574-1.20.1-port.0.1.0-20817-sources.jar` | `0.574-1.20.1-port.0.1.0-20817` |
-| `nm/nodal-mechanics-forge-1.0.7-port.0.1.0-20817-sources.jar` | `1.0.7-port.0.1.0-20817` |
-| `tb/thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20817-sources.jar` | `1.3.1710.4-1.20.1-port.0.1.0-20817` |
-| `tc/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20817-api.jar` | `4.2.3.5-1.20.1-port.0.1.0-20817` |
-| `tc/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20817-sources.jar` | `4.2.3.5-1.20.1-port.0.1.0-20817` |
-| `tm/tainted-magic-forge-8.1.1-1.20.1-port.0.1.0-20817-sources.jar` | `8.1.1-1.20.1-port.0.1.0-20817` |
-| `tt/thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20817-api.jar` | `2.5-1.20.1-port.0.1.0-20817` |
-| `tt/thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20817-sources.jar` | `2.5-1.20.1-port.0.1.0-20817` |
-| `wt/warp-theory-forge-1.5.8-GTNH-1.20.1-port.0.1.0-20817-sources.jar` | `1.5.8-GTNH-1.20.1-port.0.1.0-20817` |
+| `fm/forbidden-magic-forge-0.574-1.20.1-port.0.1.0-20818-sources.jar` | `0.574-1.20.1-port.0.1.0-20818` |
+| `nm/nodal-mechanics-forge-1.0.7-port.0.1.0-20818-sources.jar` | `1.0.7-port.0.1.0-20818` |
+| `tb/thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20818-sources.jar` | `1.3.1710.4-1.20.1-port.0.1.0-20818` |
+| `tc/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20818-api.jar` | `4.2.3.5-1.20.1-port.0.1.0-20818` |
+| `tc/thaumcraft-forge-4.2.3.5-1.20.1-port.0.1.0-20818-sources.jar` | `4.2.3.5-1.20.1-port.0.1.0-20818` |
+| `tm/tainted-magic-forge-8.1.1-1.20.1-port.0.1.0-20818-sources.jar` | `8.1.1-1.20.1-port.0.1.0-20818` |
+| `tt/thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20818-api.jar` | `2.5-1.20.1-port.0.1.0-20818` |
+| `tt/thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20818-sources.jar` | `2.5-1.20.1-port.0.1.0-20818` |
+| `wt/warp-theory-forge-1.5.8-GTNH-1.20.1-port.0.1.0-20818-sources.jar` | `1.5.8-GTNH-1.20.1-port.0.1.0-20818` |
 
 </details>
 
 ### 1.21.1-neoforge
 
-[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20817-20261230T035912Z-7236cb/1.21.1-neoforge-20817.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20817-20261230T035912Z-7236cb/1.21.1-neoforge-20817-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20817-20261230T035912Z-7236cb/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20817.jar)
+[运行 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20818-20261231T142304Z-d0d223/1.21.1-neoforge-20818.zip) · [API／源码 ZIP](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20818-20261231T142304Z-d0d223/1.21.1-neoforge-20818-dev.zip) · [本体 JAR](https://github.com/thaumcraft-port/thaumcraft-4r/releases/download/build-20818-20261231T142304Z-d0d223/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20818.jar)
 
 | 模组 ID | 运行 JAR | 构建版本 |
 | --- | --- | --- |
-| `forbidden_magic` | `forbidden-magic-neoforge-0.574-1.21.1-port.0.1.0-20817.jar` | `0.574-1.21.1-port.0.1.0-20817` |
-| `nodalmechanics` | `nodal-mechanics-neoforge-1.0.7-port.0.1.0-20817.jar` | `1.0.7-port.0.1.0-20817` |
-| `tainted_magic` | `tainted-magic-neoforge-8.1.1-1.21.1-port.0.1.0-20817.jar` | `8.1.1-1.21.1-port.0.1.0-20817` |
-| `thaumcraft` | `thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20817.jar` | `4.2.3.5-1.21.1-port.0.1.0-20817` |
-| `thaumicbases` | `thaumic-bases-neoforge-1.3.1710.4-1.21.1-port.0.1.0-20817.jar` | `1.3.1710.4-1.21.1-port.0.1.0-20817` |
-| `thaumictinkerer` | `thaumic-tinkerer-neoforge-2.5-1.21.1-port.0.1.0-20817.jar` | `2.5-1.21.1-port.0.1.0-20817` |
-| `warptheory` | `warp-theory-neoforge-1.5.8-GTNH-1.21.1-port.0.1.0-20817.jar` | `1.5.8-GTNH-1.21.1-port.0.1.0-20817` |
+| `forbidden_magic` | `forbidden-magic-neoforge-0.574-1.21.1-port.0.1.0-20818.jar` | `0.574-1.21.1-port.0.1.0-20818` |
+| `nodalmechanics` | `nodal-mechanics-neoforge-1.0.7-port.0.1.0-20818.jar` | `1.0.7-port.0.1.0-20818` |
+| `tainted_magic` | `tainted-magic-neoforge-8.1.1-1.21.1-port.0.1.0-20818.jar` | `8.1.1-1.21.1-port.0.1.0-20818` |
+| `thaumcraft` | `thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20818.jar` | `4.2.3.5-1.21.1-port.0.1.0-20818` |
+| `thaumicbases` | `thaumic-bases-neoforge-1.3.1710.4-1.21.1-port.0.1.0-20818.jar` | `1.3.1710.4-1.21.1-port.0.1.0-20818` |
+| `thaumictinkerer` | `thaumic-tinkerer-neoforge-2.5-1.21.1-port.0.1.0-20818.jar` | `2.5-1.21.1-port.0.1.0-20818` |
+| `warptheory` | `warp-theory-neoforge-1.5.8-GTNH-1.21.1-port.0.1.0-20818.jar` | `1.5.8-GTNH-1.21.1-port.0.1.0-20818` |
 
 <details>
 <summary>开发 JAR（API／源码）</summary>
 
 | 开发 JAR | 模组构建版本 |
 | --- | --- |
-| `fm/forbidden-magic-neoforge-0.574-1.21.1-port.0.1.0-20817-sources.jar` | `0.574-1.21.1-port.0.1.0-20817` |
-| `nm/nodal-mechanics-neoforge-1.0.7-port.0.1.0-20817-sources.jar` | `1.0.7-port.0.1.0-20817` |
-| `tb/thaumic-bases-neoforge-1.3.1710.4-1.21.1-port.0.1.0-20817-sources.jar` | `1.3.1710.4-1.21.1-port.0.1.0-20817` |
-| `tc/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20817-api.jar` | `4.2.3.5-1.21.1-port.0.1.0-20817` |
-| `tc/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20817-sources.jar` | `4.2.3.5-1.21.1-port.0.1.0-20817` |
-| `tm/tainted-magic-neoforge-8.1.1-1.21.1-port.0.1.0-20817-sources.jar` | `8.1.1-1.21.1-port.0.1.0-20817` |
-| `tt/thaumic-tinkerer-neoforge-2.5-1.21.1-port.0.1.0-20817-api.jar` | `2.5-1.21.1-port.0.1.0-20817` |
-| `tt/thaumic-tinkerer-neoforge-2.5-1.21.1-port.0.1.0-20817-sources.jar` | `2.5-1.21.1-port.0.1.0-20817` |
-| `wt/warp-theory-neoforge-1.5.8-GTNH-1.21.1-port.0.1.0-20817-sources.jar` | `1.5.8-GTNH-1.21.1-port.0.1.0-20817` |
+| `fm/forbidden-magic-neoforge-0.574-1.21.1-port.0.1.0-20818-sources.jar` | `0.574-1.21.1-port.0.1.0-20818` |
+| `nm/nodal-mechanics-neoforge-1.0.7-port.0.1.0-20818-sources.jar` | `1.0.7-port.0.1.0-20818` |
+| `tb/thaumic-bases-neoforge-1.3.1710.4-1.21.1-port.0.1.0-20818-sources.jar` | `1.3.1710.4-1.21.1-port.0.1.0-20818` |
+| `tc/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20818-api.jar` | `4.2.3.5-1.21.1-port.0.1.0-20818` |
+| `tc/thaumcraft-neoforge-4.2.3.5-1.21.1-port.0.1.0-20818-sources.jar` | `4.2.3.5-1.21.1-port.0.1.0-20818` |
+| `tm/tainted-magic-neoforge-8.1.1-1.21.1-port.0.1.0-20818-sources.jar` | `8.1.1-1.21.1-port.0.1.0-20818` |
+| `tt/thaumic-tinkerer-neoforge-2.5-1.21.1-port.0.1.0-20818-api.jar` | `2.5-1.21.1-port.0.1.0-20818` |
+| `tt/thaumic-tinkerer-neoforge-2.5-1.21.1-port.0.1.0-20818-sources.jar` | `2.5-1.21.1-port.0.1.0-20818` |
+| `wt/warp-theory-neoforge-1.5.8-GTNH-1.21.1-port.0.1.0-20818-sources.jar` | `1.5.8-GTNH-1.21.1-port.0.1.0-20818` |
 
 </details>
 <!-- tc4r:latest-jar-versions:end -->
